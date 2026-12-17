@@ -1,0 +1,7 @@
+hl.on("hyprland.start", function()
+    hl.exec_cmd("sleep 2 &&  waybar")
+    hl.exec_cmd("dunst")
+    hl.exec_cmd("swaybg -i /home/kr8zy/Downloads/ar8ch_1.png -m fill")
+    hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-theme 'Bibata-Modern-Classic'")
+    hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-size 24")
+end)
