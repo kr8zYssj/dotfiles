@@ -38,7 +38,10 @@ fi
 alias qwen="OLLAMA_HOST='$TAILSCALE_DATA' ollama run qwen3.5:4b"
 
 # Tailscale Up
-# alias tail="sudo tailscale up"
+alias tail-u="sudo tailscale up"
+
+# Tailscale Down
+alias tail-d="sudo tailscale down"
 
 # CodeQwen
 alias code="OLLAMA_HOST='$TAILSCALE_DATA' ollama run codeqwen"

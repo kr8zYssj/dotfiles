@@ -49,8 +49,8 @@ local function save_profiles(threshold)
 end
 
 time([[Luarocks path setup]], true)
-local package_path_str = "/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1774896198/share/lua/5.1/?.lua;/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1774896198/share/lua/5.1/?/init.lua;/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1774896198/lib/luarocks/rocks-5.1/?.lua;/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1774896198/lib/luarocks/rocks-5.1/?/init.lua"
-local install_cpath_pattern = "/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1774896198/lib/lua/5.1/?.so"
+local package_path_str = "/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1795119671/share/lua/5.1/?.lua;/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1795119671/share/lua/5.1/?/init.lua;/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1795119671/lib/luarocks/rocks-5.1/?.lua;/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1795119671/lib/luarocks/rocks-5.1/?/init.lua"
+local install_cpath_pattern = "/home/kr8zy/.cache/nvim/packer_hererocks/2.1.1795119671/lib/lua/5.1/?.so"
 if not string.find(package.path, package_path_str, 1, true) then
   package.path = package.path .. ';' .. package_path_str
 end
@@ -104,6 +104,15 @@ _G.packer_plugins = {
     path = "/home/kr8zy/.local/share/nvim/site/pack/packer/start/cmp_luasnip",
     url = "https://github.com/saadparwaiz1/cmp_luasnip"
   },
+  ["codecompanion.nvim"] = {
+    commands = { "CodeCompanion", "CodeCompanionChat", "CodeCompanionActions" },
+    config = { "\27LJ\2\nŒ\2\0\0\6\0\r\0\0156\0\0\0'\2\1\0B\0\2\0029\0\2\0'\2\3\0005\3\5\0005\4\4\0=\4\6\0035\4\b\0005\5\a\0=\5\t\0045\5\n\0=\5\v\4=\4\f\3D\0\3\0\vschema\fnum_ctx\1\0\1\fdefault\3€€\1\nmodel\1\0\2\fnum_ctx\0\nmodel\0\1\0\1\fdefault\16modelo.gguf\benv\1\0\2\vschema\0\benv\0\1\0\2\burl\31http://100.108.246.43:8080\fapi_key\tnone\22openai_compatible\vextend\27codecompanion.adapters\frequire¬\4\1\0\6\0\29\0%6\0\0\0009\0\1\0009\0\2\0005\2\3\0'\3\4\0'\4\5\0005\5\6\0B\0\5\0016\0\0\0009\0\1\0009\0\2\0005\2\a\0'\3\b\0'\4\t\0005\5\n\0B\0\5\0016\0\v\0'\2\f\0B\0\2\0029\0\r\0005\2\21\0005\3\15\0005\4\14\0=\4\16\0035\4\17\0=\4\18\0035\4\19\0=\4\20\3=\3\22\0025\3\26\0005\4\24\0003\5\23\0=\5\25\4=\4\27\3=\3\28\2B\0\2\1K\0\1\0\radapters\thttp\1\0\1\thttp\0\22openai_compatible\1\0\1\22openai_compatible\0\0\17interactions\1\0\2\17interactions\0\radapters\0\bcmd\1\0\1\fadapter\22openai_compatible\vinline\1\0\1\fadapter\22openai_compatible\tchat\1\0\3\vinline\0\bcmd\0\tchat\0\1\0\1\fadapter\22openai_compatible\nsetup\18codecompanion\frequire\1\0\1\tdesc\14AI Inline\27<cmd>CodeCompanion<cr>\15<leader>ai\1\3\0\0\6n\6v\1\0\1\tdesc\fAI Chat&<cmd>CodeCompanionChat Toggle<cr>\15<leader>aa\1\3\0\0\6n\6v\bset\vkeymap\bvim\0" },
+    loaded = false,
+    needs_bufread = false,
+    only_cond = false,
+    path = "/home/kr8zy/.local/share/nvim/site/pack/packer/opt/codecompanion.nvim",
+    url = "https://github.com/olimorris/codecompanion.nvim"
+  },
   ["friendly-snippets"] = {
     loaded = true,
     path = "/home/kr8zy/.local/share/nvim/site/pack/packer/start/friendly-snippets",
@@ -115,6 +124,7 @@ _G.packer_plugins = {
     url = "https://github.com/theprimeagen/harpoon"
   },
   ["lsp-zero.nvim"] = {
+    config = { "\27LJ\2\n°\3\0\0\f\0\24\0'6\0\0\0'\2\1\0B\0\2\0029\1\2\0B\1\1\0016\1\0\0'\3\3\0B\1\2\0029\2\4\0B\2\1\0029\3\5\0015\5\t\0005\6\a\0005\a\6\0=\a\b\6=\6\n\0059\6\v\0019\6\f\0069\6\r\0065\b\15\0009\t\v\0019\t\14\tB\t\1\2=\t\16\b9\t\v\0019\t\17\t5\v\18\0B\t\2\2=\t\19\b9\t\20\2B\t\1\2=\t\21\b9\t\22\2B\t\1\2=\t\23\bB\6\2\2=\6\v\5B\3\2\1K\0\1\0\f<S-Tab>\28select_prev_or_fallback\n<Tab>\17tab_complete\t<CR>\1\0\1\vselect\2\fconfirm\14<C-Space>\1\0\4\14<C-Space>\0\n<Tab>\0\f<S-Tab>\0\t<CR>\0\rcomplete\vinsert\vpreset\fmapping\vwindow\1\0\2\vwindow\0\fmapping\0\15completion\1\0\1\15completion\0\1\0\1\14scrolloff\3\0\nsetup\15cmp_action\bcmp\15extend_cmp\rlsp-zero\frequire\0" },
     loaded = true,
     path = "/home/kr8zy/.local/share/nvim/site/pack/packer/start/lsp-zero.nvim",
     url = "https://github.com/VonHeikemen/lsp-zero.nvim"
@@ -155,11 +165,6 @@ _G.packer_plugins = {
     path = "/home/kr8zy/.local/share/nvim/site/pack/packer/start/ofirkai",
     url = "https://github.com/ofirgall/ofirkai.nvim"
   },
-  ["ofirkai.nvim"] = {
-    loaded = true,
-    path = "/home/kr8zy/.local/share/nvim/site/pack/packer/start/ofirkai.nvim",
-    url = "https://github.com/ofirgall/ofirkai.nvim"
-  },
   ["packer.nvim"] = {
     loaded = true,
     path = "/home/kr8zy/.local/share/nvim/site/pack/packer/start/packer.nvim",
@@ -193,10 +198,40 @@ _G.packer_plugins = {
 }
 
 time([[Defining packer_plugins]], false)
+-- Config for: lsp-zero.nvim
+time([[Config for lsp-zero.nvim]], true)
+try_loadstring("\27LJ\2\n°\3\0\0\f\0\24\0'6\0\0\0'\2\1\0B\0\2\0029\1\2\0B\1\1\0016\1\0\0'\3\3\0B\1\2\0029\2\4\0B\2\1\0029\3\5\0015\5\t\0005\6\a\0005\a\6\0=\a\b\6=\6\n\0059\6\v\0019\6\f\0069\6\r\0065\b\15\0009\t\v\0019\t\14\tB\t\1\2=\t\16\b9\t\v\0019\t\17\t5\v\18\0B\t\2\2=\t\19\b9\t\20\2B\t\1\2=\t\21\b9\t\22\2B\t\1\2=\t\23\bB\6\2\2=\6\v\5B\3\2\1K\0\1\0\f<S-Tab>\28select_prev_or_fallback\n<Tab>\17tab_complete\t<CR>\1\0\1\vselect\2\fconfirm\14<C-Space>\1\0\4\14<C-Space>\0\n<Tab>\0\f<S-Tab>\0\t<CR>\0\rcomplete\vinsert\vpreset\fmapping\vwindow\1\0\2\vwindow\0\fmapping\0\15completion\1\0\1\15completion\0\1\0\1\14scrolloff\3\0\nsetup\15cmp_action\bcmp\15extend_cmp\rlsp-zero\frequire\0", "config", "lsp-zero.nvim")
+time([[Config for lsp-zero.nvim]], false)
 -- Config for: ofirkai
 time([[Config for ofirkai]], true)
 try_loadstring("\27LJ\2\n7\0\0\3\0\3\0\0056\0\0\0009\0\1\0'\2\2\0B\0\2\1K\0\1\0\24colorscheme ofirkai\bcmd\bvim\0", "config", "ofirkai")
 time([[Config for ofirkai]], false)
+
+-- Command lazy-loads
+time([[Defining lazy-load commands]], true)
+pcall(vim.api.nvim_create_user_command, 'CodeCompanion', function(cmdargs)
+          require('packer.load')({'codecompanion.nvim'}, { cmd = 'CodeCompanion', l1 = cmdargs.line1, l2 = cmdargs.line2, bang = cmdargs.bang, args = cmdargs.args, mods = cmdargs.mods }, _G.packer_plugins)
+        end,
+        {nargs = '*', range = true, bang = true, complete = function()
+          require('packer.load')({'codecompanion.nvim'}, {}, _G.packer_plugins)
+          return vim.fn.getcompletion('CodeCompanion ', 'cmdline')
+      end})
+pcall(vim.api.nvim_create_user_command, 'CodeCompanionChat', function(cmdargs)
+          require('packer.load')({'codecompanion.nvim'}, { cmd = 'CodeCompanionChat', l1 = cmdargs.line1, l2 = cmdargs.line2, bang = cmdargs.bang, args = cmdargs.args, mods = cmdargs.mods }, _G.packer_plugins)
+        end,
+        {nargs = '*', range = true, bang = true, complete = function()
+          require('packer.load')({'codecompanion.nvim'}, {}, _G.packer_plugins)
+          return vim.fn.getcompletion('CodeCompanionChat ', 'cmdline')
+      end})
+pcall(vim.api.nvim_create_user_command, 'CodeCompanionActions', function(cmdargs)
+          require('packer.load')({'codecompanion.nvim'}, { cmd = 'CodeCompanionActions', l1 = cmdargs.line1, l2 = cmdargs.line2, bang = cmdargs.bang, args = cmdargs.args, mods = cmdargs.mods }, _G.packer_plugins)
+        end,
+        {nargs = '*', range = true, bang = true, complete = function()
+          require('packer.load')({'codecompanion.nvim'}, {}, _G.packer_plugins)
+          return vim.fn.getcompletion('CodeCompanionActions ', 'cmdline')
+      end})
+time([[Defining lazy-load commands]], false)
+
 
 _G._packer.inside_compile = false
 if _G._packer.needs_bufread == true then
